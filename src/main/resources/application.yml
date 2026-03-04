@@ -1,0 +1,48 @@
+# # 非必要配置
+# spring.application.name=com.kai.tlias
+# #配置数据库连接信息
+# spring.datasource.url=jdbc:mysql://localhost:3306/tlias
+# spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+# spring.datasource.username=root
+# spring.datasource.password=1234
+
+# # @mybatis.configuration.log-impl\
+# #   java.lang.String\
+# #   org.apache.ibatis.logging.stdout.StdOutImpl
+# mybatis.configuration.log-impl=org.apache.ibatis.logging.stdout.StdOutImpl
+# mybaits.configuration.map-underscore-to-camel-case=true
+
+# 非必要配置
+spring:
+  application:
+    name: com.kai.tlias
+
+# 数据库连接信息
+  datasource:
+    url: jdbc:mysql://localhost:3306/tlias
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 1234
+
+# 文件上传配置
+  servlet:
+    multipart:
+      # 文件大小限制
+      max-file-size: 10MB
+      # 请求大小限制
+      max-request-size: 100MB
+        
+
+# MyBatis 配置
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    #  开启驼峰命名 自动对应数据库中相应字段
+    map-underscore-to-camel-case: true
+
+# 参数化配置
+aliyun:
+  OSS:
+    endpoint: https://oss-cn-shenzhen.aliyuncs.com
+    bucketName: java-first-tlias
+    region: cn-shenzhen

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!-- appender标签定义，name属性是appender的名称，class属性是appender的实现类 决定输出的位置 -->
+    <!-- 控制台输出 -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+            <!-- 格式化输出：%d表示日期，%thread表示线程名，%-5level：级别从左显示5个字符宽度，%logger{50}：最长50个字符（超出则切割 ） %msg：日志消息，%n是换行符 --> 
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50} - %msg%n</pattern>
+        </encoder>
+    </appender>
+    
+    <!-- 日志输出级别 -->
+    <root level="INFO">
+        <!-- 日志输出到控制台 -->
+        <!-- appender-ref标签引用配置的appender，这里只配置了一个appender，所以只输出到控制台 -->
+        <appender-ref ref="STDOUT" />
+    </root>
+</configuration>

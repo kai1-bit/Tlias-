@@ -1,0 +1,10 @@
+{"properties": [{
+  "name": "mybatis.configuration.log-impl",
+  "type": "java.lang.String",
+  "description": "MyBatis SQL log implementation."
+},
+ {
+      "name": "mybatis.configuration.map-underscore-to-camel-case",
+      "type": "java.lang.Boolean",
+      "description": "Map snake_case to camelCase."
+    }]}

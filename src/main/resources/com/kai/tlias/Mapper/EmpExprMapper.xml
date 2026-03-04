@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.kai.tlias.Mapper.EmpExprMapper">
+  <insert id="addempExpr" >
+    <!-- language="sql" -->
+    <!-- 动态sql -->
+    <!-- 批量插入 -->
+    insert into emp_expr(emp_id, begin, end, company, job) values
+    <foreach collection="empExpr" item="emp_expr" separator=",">
+    (#{emp_expr.empId},#{emp_expr.begin},#{emp_expr.end},#{emp_expr.company},#{emp_expr.job})
+    </foreach>
+  </insert>
+</mapper>
